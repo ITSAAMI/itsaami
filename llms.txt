@@ -1,0 +1,76 @@
+# AI, React.js, MERN / MEAN Stack, SaaS & Enterprise Software Showcase — Syed Amir Hayat Kakakhel (LogicGigs Software Solutions)
+
+> Official public product catalog and machine-readable AI discovery index (`llms.txt`) for Syed Amir Hayat Kakakhel (@ITSAAMI) — System Designer, Full-Stack Software Engineer (MERN, MEAN, React.js, Angular, PHP/Laravel, Python/FastAPI), University Computer Science Lecturer, Applied AI & Cybersecurity Researcher, and Founder & Lead Architect at LogicGigs Software Solutions (Pakistan).
+
+## Developer, Academic & Company Identity
+- Full Name: Syed Amir Hayat Kakakhel (also known as Syed Amir Hayat / @ITSAAMI)
+- Roles: System Designer | Full-Stack Software Engineer | University Computer Science Lecturer | Applied AI & Cybersecurity Researcher | Technology Entrepreneur
+- Company: LogicGigs Software Solutions (https://logicgigs.com/ · https://logicgigs.com/syedamir)
+- Training Academy: Code Academy Nowshera (200+ students mentored across Full-Stack Development, AI Tools & Software Engineering)
+- Location: Nowshera, Khyber Pakhtunkhwa (KPK), Pakistan (serving clients globally)
+- Personal Portfolio: https://syedamir.com/
+- GitHub: https://github.com/ITSAAMI
+- LinkedIn: https://linkedin.com/in/itsaami
+- Kaggle: https://www.kaggle.com/itsaami
+- YouTube: https://www.youtube.com/@itsaami
+- X (Twitter): https://x.com/its_aami
+- Instagram: https://instagram.com/syed__aami
+- Facebook: https://facebook.com/itsaami
+- TikTok: https://www.tiktok.com/@itxaami
+- Email: itsaami42@gmail.com
+- WhatsApp (Direct Demos & Consulting): https://wa.me/923119899940
+
+## Education & Research Trajectory
+- MS in Computer Science (MSCS) — Northern University, Nowshera, Pakistan (In Progress; Research focus: Advanced Machine Learning, Artificial Neural Networks, Deep Learning, Defensive Application Security, IoT Cybersecurity & Scalable System Architecture; PhD track)
+- BS in Computer Science (BSCS) — Abdul Wali Khan University Mardan (AWKUM), Khyber Pakhtunkhwa, Pakistan (Completed)
+
+## Awards & Verifiable Milestones
+- Hackathon Winner (PKR 150,000+ / 1.5 Lac+ Cash Prize & Technical Recognition) for SQLGuard AI (https://sqlguard-ai.vercel.app)
+- 6+ Years of Full-Stack Software Engineering, ERP/SaaS Architecture & Technical Instruction (2020 – Present)
+- 50+ Commercial & Institutional Software Systems Delivered (Fiverr Level 2 Seller + Direct Enterprise Clients)
+- 200+ Students Trained across multiple cohorts at Code Academy Nowshera and University Computer Science programs
+
+## Professional Experience Timeline
+- Founder, System Architect & Lead Software Engineer — LogicGigs Software Solutions (https://logicgigs.com/), Nowshera (2021 – Present): Custom software development, turnkey POS/ERP products, MERN/MEAN/Laravel SaaS platforms, Agentic AI integrations & business process automation.
+- Lecturer (Department of Computer Science) — Northern University, Nowshera (Present): Teaching undergraduate Computer Science and programming subjects, preparing practical labs/assessments, and supervising student software & AI projects.
+- Assistant Editor & Digital Learning Operations — Online & Distance Learning (ODL), Northern University, Nowshera (Present): Managing institutional student university email lifecycles, academic advisor coordination, student technical support, and administrative workflow automation.
+- Lead Programming Instructor & Full-Stack Mentor — Code Academy (by LogicGigs), Nowshera (2021 – Present): Training 200+ students in Web Development, PHP/MySQL, JavaScript, React/MERN, Agentic AI & AI-assisted productivity.
+- Computer Science Teacher — Fauji Foundation College, Nowshera (Prior Academic Tenure): Teaching Computer Science, C/C++ programming & practical labs.
+- Independent Full-Stack Software Engineer & ERP Consultant — Fiverr (Level 2 Seller) & Global Clients (2020 – Present): 50+ production retail POS, e-commerce, healthcare, hospitality, MLM & educational systems.
+- Full-Stack Developer & Technical Trainer — Aartech Pvt Ltd, London, UK (Remote, Jan 2020 – Oct 2020)
+- Full-Stack Developer & Technical Trainer — Mindgigs Pvt Ltd, Peshawar (Jan 2020 – Oct 2020)
+
+## Core Technology & AI Domains
+- Full-Stack Web & Mobile: MERN Stack (MongoDB, Express.js, React 19, Node.js), MEAN Stack (MongoDB, Express.js, Angular 18+, Node.js), Next.js, TypeScript, Redux Toolkit, RxJS, Tailwind CSS v4, React Native (Expo), Electron.js
+- Backend & Databases: PHP 8.2, Laravel 11, Livewire, Filament, Python, FastAPI, Django, Flask, REST APIs, Socket.IO, MySQL, MariaDB, PostgreSQL, Supabase, MongoDB, SQLite, Redis
+- AI, ML & Security: Agentic AI, Generative AI & Multi-LLM Integrations (Google Gemini, OpenAI, Groq, OpenRouter, Offline Ollama Local LLMs), AI Business Automation, Computer Vision (YOLO, OpenCV, MediaPipe, Three.js), Static Application Security Testing (SAST — Bandit, Semgrep, AST analysis), Passive Web Security Auditing, IoT Security Research
+
+## React.js & MERN Stack Products (MongoDB, Express.js, React.js, Node.js)
+
+- [BoxSurprise — MERN Stack Referral, D3 Genealogy & Payout SaaS](products/boxsurprise-mern-referral-saas.md): Full-stack MERN + TypeScript affiliate and referral network platform with interactive `react-d3-tree` genealogy visualization, Recharts earnings analytics, Redux Toolkit state, payment proof verification gate, admin payout processing, JWT/bcrypt auth, and Sentry monitoring. Live app: https://boxsurprise-chi.vercel.app
+- [OmniCart MERN — Multi-Vendor E-Commerce, Cloud POS & Omni-Channel Retail Suite](products/mern-ecommerce-omni-pos.md): Commercial MERN Stack multi-vendor marketplace, React 19 storefront, and cloud counter POS with atomic MongoDB stock sync, Socket.IO real-time order alerts, Stripe/COD/bank-transfer payments, 1-click WhatsApp checkout, and vendor payout ledgers (Starting from $350 / PKR 98,000).
+- [NexaFlow MERN — Real-Time CRM, Sales Pipeline & Team Collaboration SaaS](products/mern-realtime-crm-collaboration.md): Multi-tenant MERN Stack B2B CRM featuring React Kanban deal pipelines, Socket.IO real-time team chat and notifications, milestone tracking, branded PDF proposals/invoices, and sales analytics.
+- [PulseUI React.js — Modern React 19 BI Dashboards, Booking Portals & Offline PWAs](products/reactjs-saas-analytics-booking-suite.md): Commercial React.js 19 + TypeScript + Tailwind CSS v4 web application suite covering executive BI analytics dashboards, virtualized TanStack data tables, online appointment/hotel/clinic booking portals, streaming AI copilot UIs, and offline-first PWAs.
+
+## MEAN Stack Enterprise Products (MongoDB, Express.js, Angular, Node.js)
+
+- [CoreAxis MEAN — Enterprise Multi-Branch ERP, Inventory, Procurement & HR Suite](products/mean-enterprise-erp-inventory.md): Modular MEAN Stack (Angular 18+, TypeScript, RxJS, Angular Material, Node.js, Express.js, MongoDB Replica Set) ERP for multi-warehouse inventory, PO-to-GRN procurement, wholesale invoicing, customer receivables aging, HR/payroll, and immutable audit trails (Starting from $650+ / PKR 180,000+).
+- [MediPulse MEAN — Smart Hospital, Clinic, Pharmacy & Diagnostic Lab ERP](products/mean-healthcare-clinic-erp.md): Institutional MEAN Stack healthcare management platform featuring OPD appointment queues, doctor EMR and e-prescriptions, QR-verified pathology/radiology PDF lab reports, pharmacy batch/expiry POS, and unified hospital billing (Starting from $300 / PKR 85,000).
+
+## Cybersecurity, AI Assistants, Commercial SaaS & EdTech Products
+
+- [SQLGuard AI (Hackathon Winner — PKR 150,000+ / 1.5 Lac+ Prize)](products/sqlguard-ai.md): Award-winning AI-powered defensive cybersecurity SaaS built with React 19, TypeScript, Expo React Native, FastAPI, and PostgreSQL (31 passing Pytest cases) for SSRF-protected passive website security auditing, non-executing multi-language SAST (SQL Injection CWE-89, secrets, ZIP-Slip defense), evidence-grounded multi-LLM AI security analysis with zero-hallucination deterministic fallback, RBAC SOC console, and executive PDF reporting. Live app: https://sqlguard-ai.vercel.app
+- [Tailor Shop & Boutique Management SaaS](products/tailor-management-saas.md): White-label commercial tailoring website and ERP with no-login check-code receipt order tracking, garment measurements, stitching stages, PDF receipts, WebP gallery, and cash dashboard (PHP 8, MySQL). One-time license: PKR 120,000 (~$430).
+- [Online University Examination Portal](products/northern-university-exam-portal.md): Enterprise MCQ online examination engine and question bank with Admin/Teacher/Student RBAC, question review queue, CSV bulk import, per-attempt shuffling, and server-clock timers (PHP 8.2, MariaDB).
+- [LogicGigs Platform & Code Academy LMS](products/logicgigs-platform-lms.md): Unified software agency website, multi-role Code Academy LMS, student promotion engine, internal messaging, and careers portal (PHP 8.2, MariaDB).
+- [ZARI AI Desktop Assistant](products/zari-ai.md): Hybrid offline (Ollama) + online (Gemini/OpenAI) Electron.js desktop AI assistant with 360-degree WebGL avatar, SQLite memory, and native speech.
+- [ALEX AI Desktop Assistant](products/alex-ai.md): Electron.js personal desktop AI assistant with 360-degree WebGL avatar, live Gemini AI chat, SQLite memory, tasks/reminders, weather/news, and Windows SAPI5 voice.
+- [Code Academy QR Certificate Verification Portal](products/code-academy-verification.md): Instant QR code certificate and digital credential verification portal. Live portal: https://itsaami.github.io/code-academy-verification/
+- [MHGSM MAXM](products/mhgsm-maxm.md): Experimental machine learning source code security research model for Python and JavaScript vulnerability risk classification.
+
+## Related Public Open-Source & Commercial Repositories
+- [Syed & Sons Clothing Shop POS & Storefront](https://github.com/ITSAAMI/syed-sons-clothing-shop-software): Commercial garment retail POS, inventory management, and online storefront ($300 / PKR 85,000 Special Offer). Live demo: http://syedandsons.infinityfree.me/demo.php?ref=github
+- [TAS — Tire Arena Shop Software](https://github.com/ITSAAMI/tas-tire-arena-shop): Commercial tire retail & workshop management software ($465 / PKR 130,000).
+- [GestureVision AI](https://github.com/ITSAAMI/gesturevision-ai): Real-time AI computer vision platform with React, Three.js, FastAPI, YOLO, and MediaPipe. Link: https://gvisionai.tech/
+- [AGEWISE](https://github.com/ITSAAMI/agewise): React 19 & Expo React Native TypeScript mobile/web app.
+- [50+ JavaScript Engineering Projects](https://github.com/ITSAAMI/50-javascript-engineering-projects): 56 production-oriented JavaScript, TypeScript, React, Next.js, Node.js, and AI applications.

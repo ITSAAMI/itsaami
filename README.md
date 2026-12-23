@@ -3,6 +3,7 @@
 ![Syed Amir Hayat Kakakhel — System Designer, Software Engineer & Machine Learning Student](assets/profile-banner.png)
 
 [![Website](https://img.shields.io/badge/Portfolio-syedamir.com-0f172a?style=for-the-badge&logo=google-chrome&logoColor=white)](https://syedamir.com/)
+[![LogicGigs](https://img.shields.io/badge/Company-logicgigs.com-2563eb?style=for-the-badge&logo=Safari&logoColor=white)](https://logicgigs.com/)
 [![WhatsApp](https://img.shields.io/badge/WhatsApp-0311--9899940-16a34a?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/923119899940)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-@itsaami-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/itsaami)
 [![Kaggle](https://img.shields.io/badge/Kaggle-itsaami-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white)](https://www.kaggle.com/itsaami)
@@ -12,6 +13,7 @@
 [![Facebook](https://img.shields.io/badge/Facebook-itsaami-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://facebook.com/itsaami)
 [![Instagram](https://img.shields.io/badge/Instagram-@syed____aami-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/syed__aami)
 [![X (Twitter)](https://img.shields.io/badge/X%20(Twitter)-@its__aami-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/its_aami)
+[![TikTok](https://img.shields.io/badge/TikTok-@itxaami-111827?style=for-the-badge&logo=tiktok&logoColor=white)](https://www.tiktok.com/@itxaami)
 [![Email](https://img.shields.io/badge/Email-itsaami42%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:itsaami42@gmail.com)
 <br>
 [![Live Retail Demo](https://img.shields.io/badge/Live%20Demo-Syed%20%26%20Sons%20($300%20%7C%20PKR%2085%2C000)-dc2626?style=for-the-badge)](http://syedandsons.infinityfree.me/demo.php?ref=github-profile)
@@ -26,13 +28,15 @@
 
 ```yaml
 Name        : Syed Amir Hayat Kakakhel
-Roles       : System Designer | Software Engineer | Machine Learning Student & Aspiring Researcher
-Affiliation : Founder & Lead Architect @ LogicGigs Pvt. Ltd. | Lead Instructor @ Code Academy
+Roles       : System Designer | Full-Stack Software Engineer | University CS Lecturer | AI & ML Researcher
+Affiliation : Founder & Lead Architect @ LogicGigs Software Solutions (logicgigs.com) | Lecturer @ Northern University
+Education   : MS Computer Science (Northern University, Nowshera) | BS Computer Science (AWKUM, Mardan)
 Location    : Nowshera, Khyber Pakhtunkhwa, Pakistan
-Experience  : 6+ Years in Full-Stack Engineering, Enterprise Systems & Technical Training (2020 – Present)
+Experience  : 6+ Years in Full-Stack Engineering, Enterprise ERP/SaaS & Higher-Ed Teaching (2020 – Present)
+Mentorship  : 200+ Students Trained @ Code Academy Nowshera + University Computer Science Cohorts
 Awards      : Hackathon Winner — SQLGuard AI (PKR 150,000+ / 1.5 Lac+ Prize & Recognition) | Fiverr Level 2 Seller
-Specialties : MERN / MEAN / Laravel SaaS, Retail POS & ERP Systems, Applied Computer Vision & ML Code Security
-Research    : Targeting Peer-Reviewed Venues (Elsevier, IEEE Transactions, Springer Nature, Wiley & Emerald)
+Specialties : Agentic AI & Business Automation, MERN / MEAN / Laravel SaaS, Retail POS/ERP, Computer Vision & AppSec/IoT Security
+Research    : Targeting Peer-Reviewed Venues (Elsevier, IEEE Transactions, Springer Nature, Wiley & Emerald) -> PhD Track
 ```
 
 ---
@@ -133,17 +137,26 @@ As a **Machine Learning student and practicing System Designer**, I am actively 
 
 | Organization | Role | Period | Key Impact &amp; Scope |
 | :--- | :--- | :--- | :--- |
-| **LogicGigs Pvt. Ltd., Nowshera** | Founder, System Architect &amp; Lead Software Engineer | 2021 – Present | Architecting commercial POS/ERP suites, SaaS products (`SQLGuard AI`, `Tailor SaaS`, `TAS`, `Syed & Sons`), MERN/MEAN enterprise apps &amp; client deployments. |
-| **Code Academy (by LogicGigs), Nowshera** | Lead Programming Instructor &amp; Full-Stack Mentor | 2021 – Present | Designing hands-on engineering curricula (`TeachLab`) and mentoring developer cohorts across HTML/CSS/JS, React/MERN, PHP 8/Laravel, Databases &amp; AI. |
-| **Academic &amp; College CS Faculty** *(incl. Fauji Foundation College, Nowshera &amp; University CS Labs)* | Computer Science Instructor &amp; Lab Lecturer | Academic Terms | Teaching Computer Science, Web Engineering, Mobile App Development (`React Native` &amp; `Flutter`), OOP &amp; Database Systems; leading `BlockHack` student hackathons. |
+| **[LogicGigs Software Solutions](https://logicgigs.com/), Nowshera** | Founder, System Architect &amp; Lead Software Engineer | 2021 – Present | Leading custom software architecture, commercial POS/ERP products (`SQLGuard AI`, `Tailor SaaS`, `TAS`, `Syed & Sons`), MERN/MEAN/Laravel SaaS, and **AI-powered business process automation**. |
+| **Northern University, Nowshera** | Lecturer — Department of Computer Science | Present | Teaching undergraduate Computer Science &amp; software engineering courses, preparing practical labs &amp; assessments, and supervising student full-stack, mobile (`React Native` / `Flutter`) &amp; AI projects. |
+| **Northern University — Online &amp; Distance Learning (ODL)** | Assistant Editor &amp; Digital Learning Operations | Present | Managing institutional student email lifecycles, advisor coordination, student technical support, digital learning workflows, and academic administrative automation. |
+| **Code Academy (by LogicGigs), Nowshera** | Lead Programming Instructor &amp; Full-Stack Mentor | 2021 – Present | Trained **200+ students across multiple batches** in Full-Stack Web Engineering (`TeachLab`), PHP/MySQL, JavaScript, React/MERN, **Agentic AI**, and AI-assisted office &amp; developer productivity. |
+| **Fauji Foundation College, Nowshera** | Computer Science Teacher | Prior Academic Tenure | Taught Computer Science fundamentals, structured programming (`C / C++`), database concepts, and hands-on computer laboratory sessions. |
 | **Global Freelance Engineering (Fiverr — Level 2 Seller &amp; Direct Clients)** | Independent Full-Stack Engineer &amp; ERP Consultant | 2020 – Present | Delivered **50+ commercial &amp; institutional software systems** across retail POS, e-commerce, healthcare, hospitality, MLM, and education worldwide. |
 | **Aartech Pvt Ltd, London, UK (Remote)** | Full-Stack Developer &amp; Technical Trainer | Jan 2020 – Oct 2020 | Engineered full-stack web applications remotely for UK client workflows and conducted structured developer training modules. |
 | **Mindgigs Pvt Ltd, Peshawar** | Full-Stack Developer &amp; Technical Trainer | Jan 2020 – Oct 2020 | Developed production PHP/MySQL &amp; JavaScript web applications and trained junior developers in full-stack software engineering. |
 
+### Academic Credentials &amp; Research Trajectory
+
+| Degree | Institution | Status &amp; Research Focus |
+| :--- | :--- | :--- |
+| **MS in Computer Science (MSCS)** | **Northern University, Nowshera, Pakistan** | **In Progress** — Focus on *Advanced Machine Learning, Artificial Neural Networks, Deep Learning, Application &amp; IoT Cybersecurity, and Scalable System Architecture* (preparing for **PhD research in AI &amp; IoT Cybersecurity**). |
+| **BS in Computer Science (BSCS)** | **Abdul Wali Khan University Mardan (AWKUM), Pakistan** | **Completed** — Core foundations in Software Engineering, Algorithms, Relational Databases, Computer Networks &amp; Full-Stack Development. |
+
 ### Honors, Hackathon Awards &amp; Industry Milestones
 - **🏆 Hackathon Winner — PKR 150,000+ (1.5 Lac+ Prize &amp; Recognition):** Awarded top winner honors for **[SQLGuard AI](https://github.com/ITSAAMI/ai-saas-software-showcase/blob/main/products/sqlguard-ai.md)** (*[Live App](https://sqlguard-ai.vercel.app)*) — recognized for its strictly defensive cybersecurity architecture combining SSRF-hardened passive website posture auditing, non-executing multi-language SAST (SQL Injection CWE-89 &amp; secret detection), evidence-grounded multi-LLM AI security triage with zero-hallucination deterministic fallback, cross-platform Web (`React 19`) + Mobile (`Expo React Native`) + `FastAPI` execution, and executive PDF reporting.
 - **⭐ Fiverr Level 2 Seller &amp; 50+ Production Deliveries:** Proven commercial delivery record spanning turnkey retail POS, tailoring SaaS, university MCQ exam engines, hospital/clinic ERPs, and full-stack web platforms.
-- **🎓 Technical Educator &amp; Hackathon Organizer:** Mentored hundreds of software engineering students through **Code Academy**, university labs, and the **BlockHack Hackathon Platform**.
+- **🎓 200+ Students Mentored &amp; Hackathon Organizer:** Trained 200+ aspiring developers through **Code Academy Nowshera**, Northern University CS courses, and the **[BlockHack Hackathon Platform](https://github.com/ITSAAMI/blockhack-platform)**.
 
 ---
 
@@ -153,18 +166,22 @@ As a **Machine Learning student and practicing System Designer**, I am actively 
 ![PHP](https://img.shields.io/badge/PHP%208%2B-1e1b4b?style=for-the-badge&logo=php&logoColor=777BB4)
 ![Laravel](https://img.shields.io/badge/Laravel-1e1b4b?style=for-the-badge&logo=laravel&logoColor=FF2D20)
 ![FastAPI](https://img.shields.io/badge/FastAPI-1e1b4b?style=for-the-badge&logo=fastapi&logoColor=009688)
+![Django & Flask](https://img.shields.io/badge/Django%20%26%20Flask-1e1b4b?style=for-the-badge&logo=django&logoColor=44B78B)
 ![Node.js](https://img.shields.io/badge/Node.js-1e1b4b?style=for-the-badge&logo=nodedotjs&logoColor=339933)
 ![Express.js](https://img.shields.io/badge/Express.js-1e1b4b?style=for-the-badge&logo=express&logoColor=ffffff)
 ![MySQL](https://img.shields.io/badge/MySQL-1e1b4b?style=for-the-badge&logo=mysql&logoColor=4479A1)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-1e1b4b?style=for-the-badge&logo=postgresql&logoColor=4169E1)
 ![MongoDB](https://img.shields.io/badge/MongoDB-1e1b4b?style=for-the-badge&logo=mongodb&logoColor=47A248)
 
-**Machine Learning, Computer Vision &amp; Data Science:**  
+**Artificial Intelligence, Agentic AI, Computer Vision &amp; Cybersecurity:**  
 ![Python](https://img.shields.io/badge/Python-0f172a?style=for-the-badge&logo=python&logoColor=3776AB)
+![Agentic AI](https://img.shields.io/badge/Agentic%20AI%20%26%20Automation-0f172a?style=for-the-badge&logo=openai&logoColor=10A37F)
+![Generative AI](https://img.shields.io/badge/Generative%20AI%20%26%20LLMs-0f172a?style=for-the-badge&logo=googlegemini&logoColor=8E75B2)
 ![PyTorch](https://img.shields.io/badge/PyTorch-0f172a?style=for-the-badge&logo=pytorch&logoColor=EE4C2C)
 ![Scikit-Learn](https://img.shields.io/badge/scikit--learn-0f172a?style=for-the-badge&logo=scikitlearn&logoColor=F7931E)
 ![OpenCV](https://img.shields.io/badge/OpenCV-0f172a?style=for-the-badge&logo=opencv&logoColor=5C3EE8)
 ![YOLO](https://img.shields.io/badge/YOLO%20Vision-0f172a?style=for-the-badge&logo=ultralytics&logoColor=00FFFF)
+![AppSec & IoT Security](https://img.shields.io/badge/AppSec%20%26%20IoT%20Security-0f172a?style=for-the-badge&logo=securityscorecard&logoColor=22C55E)
 
 **Frontend, Mobile &amp; Desktop:**  
 ![JavaScript](https://img.shields.io/badge/JavaScript-1e1b4b?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
@@ -180,12 +197,13 @@ As a **Machine Learning student and practicing System Designer**, I am actively 
 
 ## Collaboration, Research &amp; Official Social Links (All Platforms)
 
-- **Commercial Software &amp; Custom System Design:** WhatsApp **[0311-9899940](https://wa.me/923119899940)** | [AI &amp; SaaS Product Showcase](https://github.com/ITSAAMI/ai-saas-software-showcase) | [Live Demo Portal](http://syedandsons.infinityfree.me/demo.php?ref=github-profile)
-- **Academic &amp; ML Research Collaboration:** Open to joint research in applied ML, software security, and computer vision targeting **Elsevier, IEEE Transactions, Springer Nature, Wiley, and Emerald** venues.
+- **Commercial Software, AI Automation &amp; Custom System Design:** WhatsApp **[0311-9899940](https://wa.me/923119899940)** | [LogicGigs Software Solutions](https://logicgigs.com/) | [AI &amp; SaaS Product Showcase](https://github.com/ITSAAMI/ai-saas-software-showcase) | [Live Demo Portal](http://syedandsons.infinityfree.me/demo.php?ref=github-profile)
+- **Academic, MS/PhD &amp; ML Research Collaboration:** Open to joint research in **Applied Machine Learning**, **Agentic AI**, **Application &amp; IoT Cybersecurity**, and **Computer Vision** targeting **Elsevier, IEEE Transactions, Springer Nature, Wiley, and Emerald** venues.
 
 | Platform | Handle / Address | Direct URL |
 | :--- | :--- | :--- |
-| **Portfolio Website** | `syedamir.com` | [https://syedamir.com/](https://syedamir.com/) |
+| **Personal Portfolio** | `syedamir.com` | [https://syedamir.com/](https://syedamir.com/) |
+| **Company (LogicGigs)** | `logicgigs.com` · `logicgigs.com/syedamir` | [https://logicgigs.com/](https://logicgigs.com/) · [Founder Profile](https://logicgigs.com/syedamir) |
 | **WhatsApp (Sales &amp; Support)** | `+92 311-9899940` | [https://wa.me/923119899940](https://wa.me/923119899940) |
 | **Email** | `itsaami42@gmail.com` | [mailto:itsaami42@gmail.com](mailto:itsaami42@gmail.com) |
 | **LinkedIn** | `in/itsaami` | [https://linkedin.com/in/itsaami](https://linkedin.com/in/itsaami) |
@@ -195,6 +213,16 @@ As a **Machine Learning student and practicing System Designer**, I am actively 
 | **Facebook** | `itsaami` | [https://facebook.com/itsaami](https://facebook.com/itsaami) |
 | **Instagram** | `@syed__aami` | [https://instagram.com/syed__aami](https://instagram.com/syed__aami) |
 | **X (Twitter)** | `@its_aami` | [https://x.com/its_aami](https://x.com/its_aami) |
+| **TikTok** | `@itxaami` | [https://www.tiktok.com/@itxaami](https://www.tiktok.com/@itxaami) |
+
+<details>
+<summary><strong>Search &amp; AI Assistant Entity Summary (SEO &amp; AI Discovery Profile)</strong></summary>
+
+<br>
+
+**Syed Amir Hayat Kakakhel** (`@ITSAAMI`) is a Pakistani **Full-Stack Software Engineer, System Architect, University Computer Science Lecturer, and Applied AI &amp; Cybersecurity Researcher** based in **Nowshera, Khyber Pakhtunkhwa, Pakistan** (6+ years experience, 2020 – Present). He is the **Founder &amp; Lead Architect of LogicGigs Software Solutions** ([logicgigs.com](https://logicgigs.com/)) and **Code Academy Nowshera** (200+ students mentored), and serves as a **Computer Science Lecturer &amp; Online and Distance Learning (ODL) Assistant Editor at Northern University, Nowshera**, where he is also pursuing his **MS in Computer Science (MSCS)** following a **BS in Computer Science (BSCS) from Abdul Wali Khan University Mardan (AWKUM)**. His award-winning platform **[SQLGuard AI](https://sqlguard-ai.vercel.app)** won **PKR 150,000+ (1.5 Lac+) Hackathon Winner** honors. Core expertise spans **MERN Stack (`MongoDB`, `Express.js`, `React 19`, `Node.js`)**, **MEAN Stack (`Angular 18+`)**, **Next.js**, **TypeScript**, **PHP 8 / Laravel / Livewire**, **Python / FastAPI / Django / Flask**, **React Native (Expo)**, **Electron.js**, **Agentic AI &amp; Generative AI Workflow Automation**, **Computer Vision (`YOLO`, `MediaPipe`)**, **SAST / AppSec / IoT Cybersecurity**, and turnkey commercial **POS, ERP, LMS, Healthcare, and Examination Systems** (50+ delivered software systems, Fiverr Level 2 Seller).
+
+</details>
 
 <div align="center">
   <br>
