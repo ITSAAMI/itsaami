@@ -16,6 +16,7 @@
 <br>
 [![Live Retail Demo](https://img.shields.io/badge/Live%20Demo-Syed%20%26%20Sons%20($300%20%7C%20PKR%2085%2C000)-dc2626?style=for-the-badge)](http://syedandsons.infinityfree.me/demo.php?ref=github-profile)
 [![Product Showcase](https://img.shields.io/badge/AI%20%26%20SaaS-Product%20Showcase-7c3aed?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ITSAAMI/ai-saas-software-showcase)
+[![Hackathon Winner](https://img.shields.io/badge/Hackathon%20Winner-SQLGuard%20AI%20(PKR%201.5%20Lac%2B)-d97706?style=for-the-badge)](https://github.com/ITSAAMI/ai-saas-software-showcase/blob/main/products/sqlguard-ai.md)
 
 </div>
 
@@ -26,10 +27,11 @@
 ```yaml
 Name        : Syed Amir Hayat Kakakhel
 Roles       : System Designer | Software Engineer | Machine Learning Student & Aspiring Researcher
-Affiliation : Founder & Lead Architect @ LogicGigs | Programming Instructor & Mentor
+Affiliation : Founder & Lead Architect @ LogicGigs Pvt. Ltd. | Lead Instructor @ Code Academy
 Location    : Nowshera, Khyber Pakhtunkhwa, Pakistan
 Experience  : 6+ Years in Full-Stack Engineering, Enterprise Systems & Technical Training (2020 – Present)
-Specialties : Retail POS & ERP Systems, Secure Web Architecture, Applied Computer Vision & ML Code Security
+Awards      : Hackathon Winner — SQLGuard AI (PKR 150,000+ / 1.5 Lac+ Prize & Recognition) | Fiverr Level 2 Seller
+Specialties : MERN / MEAN / Laravel SaaS, Retail POS & ERP Systems, Applied Computer Vision & ML Code Security
 Research    : Targeting Peer-Reviewed Venues (Elsevier, IEEE Transactions, Springer Nature, Wiley & Emerald)
 ```
 
@@ -127,15 +129,21 @@ As a **Machine Learning student and practicing System Designer**, I am actively 
 
 ---
 
-## Professional Experience
+## Professional Experience &amp; Academic Leadership
 
-| Organization | Role | Period |
-| :--- | :--- | :--- |
-| **LogicGigs** | Founder, System Architect &amp; Lead Software Engineer | Ongoing |
-| **Mindgigs Pvt Ltd, Peshawar** | Full Stack Developer &amp; Technical Trainer | Jan 2020 – Oct 2020 |
-| **Aartech Pvt Ltd, London (Remote)** | Full Stack Developer &amp; Technical Trainer | Jan 2020 – Oct 2020 |
+| Organization | Role | Period | Key Impact &amp; Scope |
+| :--- | :--- | :--- | :--- |
+| **LogicGigs Pvt. Ltd., Nowshera** | Founder, System Architect &amp; Lead Software Engineer | 2021 – Present | Architecting commercial POS/ERP suites, SaaS products (`SQLGuard AI`, `Tailor SaaS`, `TAS`, `Syed & Sons`), MERN/MEAN enterprise apps &amp; client deployments. |
+| **Code Academy (by LogicGigs), Nowshera** | Lead Programming Instructor &amp; Full-Stack Mentor | 2021 – Present | Designing hands-on engineering curricula (`TeachLab`) and mentoring developer cohorts across HTML/CSS/JS, React/MERN, PHP 8/Laravel, Databases &amp; AI. |
+| **Academic &amp; College CS Faculty** *(incl. Fauji Foundation College, Nowshera &amp; University CS Labs)* | Computer Science Instructor &amp; Lab Lecturer | Academic Terms | Teaching Computer Science, Web Engineering, Mobile App Development (`React Native` &amp; `Flutter`), OOP &amp; Database Systems; leading `BlockHack` student hackathons. |
+| **Global Freelance Engineering (Fiverr — Level 2 Seller &amp; Direct Clients)** | Independent Full-Stack Engineer &amp; ERP Consultant | 2020 – Present | Delivered **50+ commercial &amp; institutional software systems** across retail POS, e-commerce, healthcare, hospitality, MLM, and education worldwide. |
+| **Aartech Pvt Ltd, London, UK (Remote)** | Full-Stack Developer &amp; Technical Trainer | Jan 2020 – Oct 2020 | Engineered full-stack web applications remotely for UK client workflows and conducted structured developer training modules. |
+| **Mindgigs Pvt Ltd, Peshawar** | Full-Stack Developer &amp; Technical Trainer | Jan 2020 – Oct 2020 | Developed production PHP/MySQL &amp; JavaScript web applications and trained junior developers in full-stack software engineering. |
 
-- **50+ delivered software systems** across retail POS, e-commerce, healthcare, hospitality, education, and freelance engagements (**Fiverr Level 2 Seller**).
+### Honors, Hackathon Awards &amp; Industry Milestones
+- **🏆 Hackathon Winner — PKR 150,000+ (1.5 Lac+ Prize &amp; Recognition):** Awarded top winner honors for **[SQLGuard AI](https://github.com/ITSAAMI/ai-saas-software-showcase/blob/main/products/sqlguard-ai.md)** (*[Live App](https://sqlguard-ai.vercel.app)*) — recognized for its strictly defensive cybersecurity architecture combining SSRF-hardened passive website posture auditing, non-executing multi-language SAST (SQL Injection CWE-89 &amp; secret detection), evidence-grounded multi-LLM AI security triage with zero-hallucination deterministic fallback, cross-platform Web (`React 19`) + Mobile (`Expo React Native`) + `FastAPI` execution, and executive PDF reporting.
+- **⭐ Fiverr Level 2 Seller &amp; 50+ Production Deliveries:** Proven commercial delivery record spanning turnkey retail POS, tailoring SaaS, university MCQ exam engines, hospital/clinic ERPs, and full-stack web platforms.
+- **🎓 Technical Educator &amp; Hackathon Organizer:** Mentored hundreds of software engineering students through **Code Academy**, university labs, and the **BlockHack Hackathon Platform**.
 
 ---
 
