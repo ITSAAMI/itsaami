@@ -31,7 +31,7 @@ Research    : Targeting Peer-Reviewed Venues (Elsevier, IEEE Transactions, Sprin
 
 | System Designer | Software Engineer | Machine Learning Student & Researcher |
 | :--- | :--- | :--- |
-| Relational database architecture (`MySQL / MariaDB / PostgreSQL`), ACID transactional workflows, multi-tenant SaaS & role-based security design. | Production full-stack engineering in **PHP 8+**, **Laravel (Livewire/Filament)**, **Python (FastAPI)**, **React / Next.js**, **React Native (Expo)**, and **Electron**. | Studying applied **Machine Learning**, **Computer Vision (YOLO, pose & gesture tracking)**, and **ML-assisted Static Code Security Analysis (SAST)** with a structured publication roadmap. |
+| Relational &amp; NoSQL database architecture (`MySQL / MariaDB / PostgreSQL / MongoDB`), ACID transactional workflows, multi-tenant SaaS &amp; role-based security design. | Production full-stack engineering in **MERN Stack (`MongoDB`, `Express`, `React 19`, `Node.js`)**, **MEAN Stack (`Angular 18+`)**, **Next.js**, **PHP 8+ / Laravel**, **Python (FastAPI)**, **React Native (Expo)** &amp; **Electron**. | Studying applied **Machine Learning**, **Computer Vision (YOLO, pose &amp; gesture tracking)**, and **ML-assisted Static Code Security Analysis (SAST)** with a structured publication roadmap. |
 
 ---
 
@@ -44,8 +44,9 @@ Production-ready, one-time-license business systems designed for boutiques, reta
 | **[Syed & Sons — Clothing Shop POS, Stock Manager & Storefront](https://github.com/ITSAAMI/syed-sons-clothing-shop-software)** | `PHP 8+` `MySQL` `Bootstrap 5` `E-Commerce` `POS` | **Standard &#36;350**<br>**Special Offer: &#36;300 for All** | [Unlock Live Demo &rarr;](http://syedandsons.infinityfree.me/demo.php?ref=github-profile) · [Showcase Repo](https://github.com/ITSAAMI/syed-sons-clothing-shop-software) |
 | **[TAS — Tire Arena Shop & Workshop Manager](https://github.com/ITSAAMI/tas-tire-arena-shop)** | `POS` `Inventory` `Job Cards` `Thermal Receipts` | **PKR 130,000** *(~&#36;465)* | [View Showcase Repo &rarr;](https://github.com/ITSAAMI/tas-tire-arena-shop) |
 | **[Tailor Management SaaS Platform](https://github.com/ITSAAMI/ai-saas-software-showcase/blob/main/products/tailor-management-saas.md)** | `PHP` `MySQL` `Measurements` `Orders & Billing` | **PKR 120,000** *(~&#36;430)* | [Product Specs](https://github.com/ITSAAMI/ai-saas-software-showcase/blob/main/products/tailor-management-saas.md) · [Inquire on WhatsApp &rarr;](https://wa.me/923119899940?text=Assalam-o-Alaikum!%20I%20want%20details%20for%20the%20Tailor%20Management%20SaaS.) |
-| **Hospital / Hotel / School Management Systems** | `Core PHP` `MySQL` `Role-Based ERP` | **Starting from &#36;300** | [Request Demo on WhatsApp &rarr;](https://wa.me/923119899940?text=Assalam-o-Alaikum!%20I%20want%20details%20on%20your%20Management%20Systems.) |
-| **Custom Enterprise ERP & SaaS Platforms** *(FragVault / Multi-Branch ERP)* | `Laravel 11` `Livewire` `Filament` `React / Next.js` | **Custom Quote** | [Full Product Catalog](https://github.com/ITSAAMI/ai-saas-software-showcase) · [Discuss Architecture &rarr;](https://wa.me/923119899940?text=Assalam-o-Alaikum!%20I%20want%20to%20discuss%20a%20custom%20software%20system.) |
+| **[OmniCart MERN](https://github.com/ITSAAMI/ai-saas-software-showcase/blob/main/products/mern-ecommerce-omni-pos.md) &amp; [NexaFlow MERN CRM](https://github.com/ITSAAMI/ai-saas-software-showcase/blob/main/products/mern-realtime-crm-collaboration.md)** | `MERN Stack` `MongoDB` `Express` `React 19` `Node.js` `Socket.IO` | **Starting from &#36;350** | [E-Commerce &amp; POS](https://github.com/ITSAAMI/ai-saas-software-showcase/blob/main/products/mern-ecommerce-omni-pos.md) · [Real-Time CRM](https://github.com/ITSAAMI/ai-saas-software-showcase/blob/main/products/mern-realtime-crm-collaboration.md) |
+| **[MediPulse MEAN Hospital ERP](https://github.com/ITSAAMI/ai-saas-software-showcase/blob/main/products/mean-healthcare-clinic-erp.md) &amp; Hotel / School Systems** | `MEAN Stack` `Angular 18+` `Node.js` `MongoDB` / `PHP & MySQL` | **Starting from &#36;300** | [MediPulse Specs](https://github.com/ITSAAMI/ai-saas-software-showcase/blob/main/products/mean-healthcare-clinic-erp.md) · [Request Demo &rarr;](https://wa.me/923119899940?text=Assalam-o-Alaikum!%20I%20want%20details%20on%20your%20Management%20Systems.) |
+| **[CoreAxis MEAN Multi-Branch ERP](https://github.com/ITSAAMI/ai-saas-software-showcase/blob/main/products/mean-enterprise-erp-inventory.md) &amp; Custom SaaS** | `MEAN / MERN` `Angular` `React / Next.js` `Laravel 11` | **Custom Quote** | [CoreAxis ERP](https://github.com/ITSAAMI/ai-saas-software-showcase/blob/main/products/mean-enterprise-erp-inventory.md) · [Full Catalog](https://github.com/ITSAAMI/ai-saas-software-showcase) |
 
 > **Flagship Deal:** Get the complete **Syed & Sons Clothing Shop POS & Online Storefront** (**Standard &#36;350**) for just **&#36;300** (*Best Software in &#36;300 for All*) — including 256-product catalog architecture, multi-angle bridal galleries, real-time stock & profit analytics, security hardening, and English/Urdu Business Guide PDFs. [Register your details to unlock the live demo &rarr;](http://syedandsons.infinityfree.me/demo.php?ref=github-profile)
 
@@ -53,21 +54,25 @@ Production-ready, one-time-license business systems designed for boutiques, reta
 
 ## Featured Engineering, System Design & Machine Learning Projects
 
-> **Explore All Proprietary AI & Commercial Systems:** Browse full architectural specs, live demos, and licensing guides in the **[AI, SaaS & Enterprise Software Showcase (`ai-saas-software-showcase`)](https://github.com/ITSAAMI/ai-saas-software-showcase)**.
+> **Explore All 14 Proprietary AI, React.js, MERN, MEAN & Commercial Systems:** Browse full architectural specs, live demos, and licensing guides in the **[AI, React.js, MERN / MEAN & Enterprise Software Showcase (`ai-saas-software-showcase`)](https://github.com/ITSAAMI/ai-saas-software-showcase)**.
 
 ### Machine Learning, Computer Vision & AI Security
 | Project | Domain & Tech Stack | Highlights |
 | :--- | :--- | :--- |
 | **[GestureVision AI](https://github.com/ITSAAMI/gesturevision-ai)** | `Python` `YOLO` `OpenCV` `React` `Three.js` | Real-time computer vision pipeline for human detection, face recognition, hand gesture tracking, body pose estimation & interactive 3D particle visualization. |
-| **[SQLGuard AI](https://github.com/ITSAAMI/ai-saas-software-showcase/blob/main/products/sqlguard-ai.md)** *([Live App](https://sqlguard-ai.vercel.app))* | `FastAPI` `React 19` `Expo React Native` `PostgreSQL` `SAST` | AI-powered defensive cybersecurity SaaS for passive website auditing, static code analysis (SAST), SQL-injection detection, and executive PDF reporting. |
+| **[SQLGuard AI](https://github.com/ITSAAMI/ai-saas-software-showcase/blob/main/products/sqlguard-ai.md)** *([Live App](https://sqlguard-ai.vercel.app))* | `React 19` `FastAPI` `Expo React Native` `PostgreSQL` `SAST` | AI-powered defensive cybersecurity SaaS for passive website auditing, static code analysis (SAST), SQL-injection detection, and executive PDF reporting. |
 | **[MHGSM MAXM](https://github.com/ITSAAMI/ai-saas-software-showcase/blob/main/products/mhgsm-maxm.md)** *(ML Research)* | `Python` `Machine Learning` `Code Security` | Experimental machine learning research prototype exploring leakage-safe automated vulnerability pattern classification in source code. |
 | **[ZARI AI](https://github.com/ITSAAMI/ai-saas-software-showcase/blob/main/products/zari-ai.md)** & **[ALEX AI](https://github.com/ITSAAMI/ai-saas-software-showcase/blob/main/products/alex-ai.md)** *(Desktop AI)* | `Electron.js` `WebGL` `Ollama` `Gemini` `SQLite` | Hybrid offline/online personal intelligent desktop assistants featuring 360° interactive WebGL avatars, local SQLite memory, and native speech. |
 
-### System Design, Full-Stack Engineering & Teaching
+### React.js, MERN Stack, MEAN Stack & Full-Stack Systems
 | Project | Domain & Tech Stack | Highlights |
 | :--- | :--- | :--- |
+| **[BoxSurprise MERN](https://github.com/ITSAAMI/ai-saas-software-showcase/blob/main/products/boxsurprise-mern-referral-saas.md)** *([Live App](https://boxsurprise-chi.vercel.app))* | `MERN Stack` `MongoDB` `Express` `React 19` `Node.js` `D3.js` | Production MERN &amp; TypeScript referral network platform featuring interactive D3 genealogy trees, Redux Toolkit state, payment proof verification &amp; admin payout management. |
+| **[OmniCart MERN](https://github.com/ITSAAMI/ai-saas-software-showcase/blob/main/products/mern-ecommerce-omni-pos.md)** &amp; **[NexaFlow MERN](https://github.com/ITSAAMI/ai-saas-software-showcase/blob/main/products/mern-realtime-crm-collaboration.md)** | `MERN Stack` `React 19` `Socket.IO` `Redux` `Tailwind v4` | Multi-vendor e-commerce + synchronized cloud POS, and real-time B2B CRM with Kanban deal pipelines, live WebSocket chat &amp; executive Recharts analytics. |
+| **[CoreAxis MEAN ERP](https://github.com/ITSAAMI/ai-saas-software-showcase/blob/main/products/mean-enterprise-erp-inventory.md)** &amp; **[MediPulse MEAN HMS](https://github.com/ITSAAMI/ai-saas-software-showcase/blob/main/products/mean-healthcare-clinic-erp.md)** | `MEAN Stack` `MongoDB` `Express` `Angular 18+` `RxJS` `Node.js` | Enterprise multi-branch inventory/procurement/HR ERP and smart hospital/clinic/diagnostic lab platform with QR-verified PDF reports. |
+| **[PulseUI React.js Suite](https://github.com/ITSAAMI/ai-saas-software-showcase/blob/main/products/reactjs-saas-analytics-booking-suite.md)** &amp; **[AGEWISE](https://github.com/ITSAAMI/agewise)** | `React 19` `TypeScript` `Vite / Next.js` `Expo React Native` | Executive BI dashboards, virtualized TanStack tables, online booking portals, offline-first PWAs, and cross-platform mobile apps. |
 | **[clothing-shop-stock-manager](https://github.com/ITSAAMI/clothing-shop-stock-manager)** | `Core PHP 8+` `MySQLi` `InnoDB` `Bootstrap 5` | Open-architecture Core PHP retail stock & storefront system with ACID stock transactions, multi-image galleries, CSV exports & OWASP-aligned security controls. |
-| **[50-javascript-engineering-projects](https://github.com/ITSAAMI/50-javascript-engineering-projects)** | `JavaScript` `APIs` `SaaS` `Automation` | Collection of 50+ real-world software engineering applications spanning APIs, real-time web systems, automation, and modern UI engineering. |
+| **[50-javascript-engineering-projects](https://github.com/ITSAAMI/50-javascript-engineering-projects)** | `JavaScript` `TypeScript` `React` `Next.js` `Node.js` | Collection of 56 production-oriented applications spanning React, Next.js, Express/Fastify APIs, real-time systems, AI agents, and distributed SaaS patterns. |
 | **[EduVote — Secure Student Voting System](https://github.com/ITSAAMI/eduvote-student-voting-system)** | `JavaScript` `HTML5` `CSS3` `Security UX` | Secure digital election & voting web architecture built for educational institutions. |
 | **[University Exam Portal](https://github.com/ITSAAMI/ai-saas-software-showcase/blob/main/products/northern-university-exam-portal.md)**, **[LogicGigs LMS](https://github.com/ITSAAMI/ai-saas-software-showcase/blob/main/products/logicgigs-platform-lms.md)** & **[QR Verification](https://github.com/ITSAAMI/ai-saas-software-showcase/blob/main/products/code-academy-verification.md)** | `PHP 8.2` `MariaDB` `cPanel` `QR Verification` | Production MCQ examination engine, academic question bank, Code Academy LMS, and QR-verified digital certification portal. |
 | **[TeachLab](https://github.com/ITSAAMI/teachlab)** & **[Code Academy Teaching Resources](https://github.com/ITSAAMI/code-academy-teaching-resources)** | `Curriculum` `Mentorship` `Web Engineering` | Structured teaching labs, programming assignments, and mentorship materials delivered to software engineering students. |
@@ -133,6 +138,7 @@ As a **Machine Learning student and practicing System Designer**, I am actively 
 ![Laravel](https://img.shields.io/badge/Laravel-1e1b4b?style=for-the-badge&logo=laravel&logoColor=FF2D20)
 ![FastAPI](https://img.shields.io/badge/FastAPI-1e1b4b?style=for-the-badge&logo=fastapi&logoColor=009688)
 ![Node.js](https://img.shields.io/badge/Node.js-1e1b4b?style=for-the-badge&logo=nodedotjs&logoColor=339933)
+![Express.js](https://img.shields.io/badge/Express.js-1e1b4b?style=for-the-badge&logo=express&logoColor=ffffff)
 ![MySQL](https://img.shields.io/badge/MySQL-1e1b4b?style=for-the-badge&logo=mysql&logoColor=4479A1)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-1e1b4b?style=for-the-badge&logo=postgresql&logoColor=4169E1)
 ![MongoDB](https://img.shields.io/badge/MongoDB-1e1b4b?style=for-the-badge&logo=mongodb&logoColor=47A248)
@@ -147,8 +153,10 @@ As a **Machine Learning student and practicing System Designer**, I am actively 
 **Frontend, Mobile &amp; Desktop:**  
 ![JavaScript](https://img.shields.io/badge/JavaScript-1e1b4b?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
 ![TypeScript](https://img.shields.io/badge/TypeScript-1e1b4b?style=for-the-badge&logo=typescript&logoColor=3178C6)
-![React](https://img.shields.io/badge/React%20%26%20React%20Native-1e1b4b?style=for-the-badge&logo=react&logoColor=61DAFB)
+![React](https://img.shields.io/badge/React%2019%20%26%20React%20Native-1e1b4b?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Angular](https://img.shields.io/badge/Angular%2018%2B-1e1b4b?style=for-the-badge&logo=angular&logoColor=DD0031)
 ![Next.js](https://img.shields.io/badge/Next.js-1e1b4b?style=for-the-badge&logo=nextdotjs&logoColor=ffffff)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-1e1b4b?style=for-the-badge&logo=tailwindcss&logoColor=06B6D4)
 ![Bootstrap 5](https://img.shields.io/badge/Bootstrap%205-1e1b4b?style=for-the-badge&logo=bootstrap&logoColor=7952B3)
 ![Electron](https://img.shields.io/badge/Electron-1e1b4b?style=for-the-badge&logo=electron&logoColor=47848F)
 
