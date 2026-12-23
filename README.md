@@ -7,6 +7,7 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Syed%20Amir%20Hayat-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/itsaami)
 [![Instagram](https://img.shields.io/badge/Instagram-@syed____aami-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/syed__aami)
 [![Live Retail Demo](https://img.shields.io/badge/Live%20Demo-Syed%20%26%20Sons%20($300%20Offer)-dc2626?style=for-the-badge)](http://syedandsons.infinityfree.me/demo.php?ref=github-profile)
+[![Product Showcase](https://img.shields.io/badge/AI%20%26%20SaaS-Product%20Showcase-7c3aed?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ITSAAMI/ai-saas-software-showcase)
 
 </div>
 
@@ -41,10 +42,10 @@ Production-ready, one-time-license business systems designed for boutiques, reta
 | Software Product | Category & Stack | Commercial Price | Live Demo / Showcase |
 | :--- | :--- | :---: | :--- |
 | **[Syed & Sons — Clothing Shop POS, Stock Manager & Storefront](https://github.com/ITSAAMI/syed-sons-clothing-shop-software)** | `PHP 8+` `MySQL` `Bootstrap 5` `E-Commerce` `POS` | **Standard &#36;350**<br>**Special Offer: &#36;300 for All** | [Unlock Live Demo &rarr;](http://syedandsons.infinityfree.me/demo.php?ref=github-profile) · [Showcase Repo](https://github.com/ITSAAMI/syed-sons-clothing-shop-software) |
-| **[TAS — Tire Arena Shop & Workshop Manager](https://github.com/ITSAAMI/TAS-Tire-Arena-Shop)** | `POS` `Inventory` `Job Cards` `Thermal Receipts` | **PKR 130,000** *(~&#36;465)* | [View Showcase Repo &rarr;](https://github.com/ITSAAMI/TAS-Tire-Arena-Shop) |
-| **Tailor Management SaaS Platform** | `PHP` `MySQL` `Measurements` `Orders & Billing` | **PKR 120,000** *(~&#36;430)* | [Inquire on WhatsApp &rarr;](https://wa.me/923119899940?text=Assalam-o-Alaikum!%20I%20want%20details%20for%20the%20Tailor%20Management%20SaaS.) |
+| **[TAS — Tire Arena Shop & Workshop Manager](https://github.com/ITSAAMI/tas-tire-arena-shop)** | `POS` `Inventory` `Job Cards` `Thermal Receipts` | **PKR 130,000** *(~&#36;465)* | [View Showcase Repo &rarr;](https://github.com/ITSAAMI/tas-tire-arena-shop) |
+| **[Tailor Management SaaS Platform](https://github.com/ITSAAMI/ai-saas-software-showcase/blob/main/products/tailor-management-saas.md)** | `PHP` `MySQL` `Measurements` `Orders & Billing` | **PKR 120,000** *(~&#36;430)* | [Product Specs](https://github.com/ITSAAMI/ai-saas-software-showcase/blob/main/products/tailor-management-saas.md) · [Inquire on WhatsApp &rarr;](https://wa.me/923119899940?text=Assalam-o-Alaikum!%20I%20want%20details%20for%20the%20Tailor%20Management%20SaaS.) |
 | **Hospital / Hotel / School Management Systems** | `Core PHP` `MySQL` `Role-Based ERP` | **Starting from &#36;300** | [Request Demo on WhatsApp &rarr;](https://wa.me/923119899940?text=Assalam-o-Alaikum!%20I%20want%20details%20on%20your%20Management%20Systems.) |
-| **Custom Enterprise ERP & SaaS Platforms** *(FragVault / Multi-Branch ERP)* | `Laravel 11` `Livewire` `Filament` `React / Next.js` | **Custom Quote** | [Discuss Architecture &rarr;](https://wa.me/923119899940?text=Assalam-o-Alaikum!%20I%20want%20to%20discuss%20a%20custom%20software%20system.) |
+| **Custom Enterprise ERP & SaaS Platforms** *(FragVault / Multi-Branch ERP)* | `Laravel 11` `Livewire` `Filament` `React / Next.js` | **Custom Quote** | [Full Product Catalog](https://github.com/ITSAAMI/ai-saas-software-showcase) · [Discuss Architecture &rarr;](https://wa.me/923119899940?text=Assalam-o-Alaikum!%20I%20want%20to%20discuss%20a%20custom%20software%20system.) |
 
 > **Flagship Deal:** Get the complete **Syed & Sons Clothing Shop POS & Online Storefront** (**Standard &#36;350**) for just **&#36;300** (*Best Software in &#36;300 for All*) — including 256-product catalog architecture, multi-angle bridal galleries, real-time stock & profit analytics, security hardening, and English/Urdu Business Guide PDFs. [Register your details to unlock the live demo &rarr;](http://syedandsons.infinityfree.me/demo.php?ref=github-profile)
 
@@ -52,22 +53,24 @@ Production-ready, one-time-license business systems designed for boutiques, reta
 
 ## Featured Engineering, System Design & Machine Learning Projects
 
+> **Explore All Proprietary AI & Commercial Systems:** Browse full architectural specs, live demos, and licensing guides in the **[AI, SaaS & Enterprise Software Showcase (`ai-saas-software-showcase`)](https://github.com/ITSAAMI/ai-saas-software-showcase)**.
+
 ### Machine Learning, Computer Vision & AI Security
 | Project | Domain & Tech Stack | Highlights |
 | :--- | :--- | :--- |
-| **[GestureVision-AI](https://github.com/ITSAAMI/GestureVision-AI)** | `Python` `YOLO` `OpenCV` `React` `Three.js` | Real-time computer vision pipeline for human detection, face recognition, hand gesture tracking, body pose estimation & interactive 3D particle visualization. |
-| **SQLGuard AI** *(Private R&amp;D)* | `FastAPI` `React` `React Native` `PostgreSQL` `SAST` | AI-powered defensive cybersecurity platform for passive website auditing, static code analysis (SAST), and SQL-injection risk detection. |
-| **MHGSM MAXM** *(Private ML Research)* | `Python` `Machine Learning` `Code Security` | Experimental machine learning research prototype exploring automated vulnerability pattern classification in source code. |
-| **ZARI AI** *(Private Desktop AI)* | `Electron.js` `JavaScript` `AI Assistant` | Personal intelligent digital assistant packaged as a cross-platform desktop application. |
+| **[GestureVision AI](https://github.com/ITSAAMI/gesturevision-ai)** | `Python` `YOLO` `OpenCV` `React` `Three.js` | Real-time computer vision pipeline for human detection, face recognition, hand gesture tracking, body pose estimation & interactive 3D particle visualization. |
+| **[SQLGuard AI](https://github.com/ITSAAMI/ai-saas-software-showcase/blob/main/products/sqlguard-ai.md)** *([Live App](https://sqlguard-ai.vercel.app))* | `FastAPI` `React 19` `Expo React Native` `PostgreSQL` `SAST` | AI-powered defensive cybersecurity SaaS for passive website auditing, static code analysis (SAST), SQL-injection detection, and executive PDF reporting. |
+| **[MHGSM MAXM](https://github.com/ITSAAMI/ai-saas-software-showcase/blob/main/products/mhgsm-maxm.md)** *(ML Research)* | `Python` `Machine Learning` `Code Security` | Experimental machine learning research prototype exploring leakage-safe automated vulnerability pattern classification in source code. |
+| **[ZARI AI](https://github.com/ITSAAMI/ai-saas-software-showcase/blob/main/products/zari-ai.md)** & **[ALEX AI](https://github.com/ITSAAMI/ai-saas-software-showcase/blob/main/products/alex-ai.md)** *(Desktop AI)* | `Electron.js` `WebGL` `Ollama` `Gemini` `SQLite` | Hybrid offline/online personal intelligent desktop assistants featuring 360° interactive WebGL avatars, local SQLite memory, and native speech. |
 
 ### System Design, Full-Stack Engineering & Teaching
 | Project | Domain & Tech Stack | Highlights |
 | :--- | :--- | :--- |
 | **[clothing-shop-stock-manager](https://github.com/ITSAAMI/clothing-shop-stock-manager)** | `Core PHP 8+` `MySQLi` `InnoDB` `Bootstrap 5` | Open-architecture Core PHP retail stock & storefront system with ACID stock transactions, multi-image galleries, CSV exports & OWASP-aligned security controls. |
-| **[50-JavaScript-Engineering-Projects](https://github.com/ITSAAMI/50-JavaScript-Engineering-Projects)** | `JavaScript` `APIs` `SaaS` `Automation` | Collection of 50+ real-world software engineering applications spanning APIs, real-time web systems, automation, and modern UI engineering. |
-| **[EduVote — Secure Student Voting System](https://github.com/ITSAAMI/EduVote---Secure-Student-Voting-System)** | `JavaScript` `HTML5` `CSS3` `Security UX` | Secure digital election & voting web architecture built for educational institutions. |
-| **Northern University Exam Portal & LogicGigs LMS** *(Private)* | `PHP 8.2` `MariaDB` `cPanel` `QR Verification` | Production MCQ examination engine, academic question bank, Code Academy LMS, and QR-verified digital certification portal. |
-| **[TeachLab](https://github.com/ITSAAMI/TeachLab)** & **[CodeAcademy-Teaching-Resources](https://github.com/ITSAAMI/CodeAcademy-Teaching-Resources)** | `Curriculum` `Mentorship` `Web Engineering` | Structured teaching labs, programming assignments, and mentorship materials delivered to software engineering students. |
+| **[50-javascript-engineering-projects](https://github.com/ITSAAMI/50-javascript-engineering-projects)** | `JavaScript` `APIs` `SaaS` `Automation` | Collection of 50+ real-world software engineering applications spanning APIs, real-time web systems, automation, and modern UI engineering. |
+| **[EduVote — Secure Student Voting System](https://github.com/ITSAAMI/eduvote-student-voting-system)** | `JavaScript` `HTML5` `CSS3` `Security UX` | Secure digital election & voting web architecture built for educational institutions. |
+| **[University Exam Portal](https://github.com/ITSAAMI/ai-saas-software-showcase/blob/main/products/northern-university-exam-portal.md)**, **[LogicGigs LMS](https://github.com/ITSAAMI/ai-saas-software-showcase/blob/main/products/logicgigs-platform-lms.md)** & **[QR Verification](https://github.com/ITSAAMI/ai-saas-software-showcase/blob/main/products/code-academy-verification.md)** | `PHP 8.2` `MariaDB` `cPanel` `QR Verification` | Production MCQ examination engine, academic question bank, Code Academy LMS, and QR-verified digital certification portal. |
+| **[TeachLab](https://github.com/ITSAAMI/teachlab)** & **[Code Academy Teaching Resources](https://github.com/ITSAAMI/code-academy-teaching-resources)** | `Curriculum` `Mentorship` `Web Engineering` | Structured teaching labs, programming assignments, and mentorship materials delivered to software engineering students. |
 
 ---
 
@@ -153,7 +156,7 @@ As a **Machine Learning student and practicing System Designer**, I am actively 
 
 ## Collaboration, Research &amp; Software Inquiries
 
-- **Commercial Software &amp; Custom System Design:** WhatsApp **[0311-9899940](https://wa.me/923119899940)** | [Live Demo Portal](http://syedandsons.infinityfree.me/demo.php?ref=github-profile)
+- **Commercial Software &amp; Custom System Design:** WhatsApp **[0311-9899940](https://wa.me/923119899940)** | [AI &amp; SaaS Product Showcase](https://github.com/ITSAAMI/ai-saas-software-showcase) | [Live Demo Portal](http://syedandsons.infinityfree.me/demo.php?ref=github-profile)
 - **Academic &amp; ML Research Collaboration:** Open to joint research in applied ML, software security, and computer vision targeting **Elsevier, IEEE Transactions, Springer Nature, Wiley, and Emerald** venues.
 - **Website:** [syedamir.com](https://syedamir.com/) &middot; **LinkedIn:** [linkedin.com/in/itsaami](https://linkedin.com/in/itsaami) &middot; **Instagram:** [@syed__aami](https://instagram.com/syed__aami)
 
