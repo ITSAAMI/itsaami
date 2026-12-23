@@ -4,9 +4,17 @@
 
 [![Website](https://img.shields.io/badge/Portfolio-syedamir.com-0f172a?style=for-the-badge&logo=google-chrome&logoColor=white)](https://syedamir.com/)
 [![WhatsApp](https://img.shields.io/badge/WhatsApp-0311--9899940-16a34a?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/923119899940)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Syed%20Amir%20Hayat-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/itsaami)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-@itsaami-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/itsaami)
+[![Kaggle](https://img.shields.io/badge/Kaggle-itsaami-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white)](https://www.kaggle.com/itsaami)
+[![GitHub](https://img.shields.io/badge/GitHub-@ITSAAMI-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ITSAAMI)
+<br>
+[![YouTube](https://img.shields.io/badge/YouTube-@itsaami-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@itsaami)
+[![Facebook](https://img.shields.io/badge/Facebook-itsaami-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://facebook.com/itsaami)
 [![Instagram](https://img.shields.io/badge/Instagram-@syed____aami-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/syed__aami)
-[![Live Retail Demo](https://img.shields.io/badge/Live%20Demo-Syed%20%26%20Sons%20($300%20Offer)-dc2626?style=for-the-badge)](http://syedandsons.infinityfree.me/demo.php?ref=github-profile)
+[![X (Twitter)](https://img.shields.io/badge/X%20(Twitter)-@its__aami-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/its_aami)
+[![Email](https://img.shields.io/badge/Email-itsaami42%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:itsaami42@gmail.com)
+<br>
+[![Live Retail Demo](https://img.shields.io/badge/Live%20Demo-Syed%20%26%20Sons%20($300%20%7C%20PKR%2085%2C000)-dc2626?style=for-the-badge)](http://syedandsons.infinityfree.me/demo.php?ref=github-profile)
 [![Product Showcase](https://img.shields.io/badge/AI%20%26%20SaaS-Product%20Showcase-7c3aed?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ITSAAMI/ai-saas-software-showcase)
 
 </div>
@@ -35,20 +43,20 @@ Research    : Targeting Peer-Reviewed Venues (Elsevier, IEEE Transactions, Sprin
 
 ---
 
-## Commercial Ready-Made Software & Pricing
+## Commercial Ready-Made Software & Pricing (USD & PKR)
 
 Production-ready, one-time-license business systems designed for boutiques, retail shops, workshops, clinics, and institutions — **zero monthly subscription fees**.
 
-| Software Product | Category & Stack | Commercial Price | Live Demo / Showcase |
-| :--- | :--- | :---: | :--- |
-| **[Syed & Sons — Clothing Shop POS, Stock Manager & Storefront](https://github.com/ITSAAMI/syed-sons-clothing-shop-software)** | `PHP 8+` `MySQL` `Bootstrap 5` `E-Commerce` `POS` | **Standard &#36;350**<br>**Special Offer: &#36;300 for All** | [Unlock Live Demo &rarr;](http://syedandsons.infinityfree.me/demo.php?ref=github-profile) · [Showcase Repo](https://github.com/ITSAAMI/syed-sons-clothing-shop-software) |
-| **[TAS — Tire Arena Shop & Workshop Manager](https://github.com/ITSAAMI/tas-tire-arena-shop)** | `POS` `Inventory` `Job Cards` `Thermal Receipts` | **PKR 130,000** *(~&#36;465)* | [View Showcase Repo &rarr;](https://github.com/ITSAAMI/tas-tire-arena-shop) |
-| **[Tailor Management SaaS Platform](https://github.com/ITSAAMI/ai-saas-software-showcase/blob/main/products/tailor-management-saas.md)** | `PHP` `MySQL` `Measurements` `Orders & Billing` | **PKR 120,000** *(~&#36;430)* | [Product Specs](https://github.com/ITSAAMI/ai-saas-software-showcase/blob/main/products/tailor-management-saas.md) · [Inquire on WhatsApp &rarr;](https://wa.me/923119899940?text=Assalam-o-Alaikum!%20I%20want%20details%20for%20the%20Tailor%20Management%20SaaS.) |
-| **[OmniCart MERN](https://github.com/ITSAAMI/ai-saas-software-showcase/blob/main/products/mern-ecommerce-omni-pos.md) &amp; [NexaFlow MERN CRM](https://github.com/ITSAAMI/ai-saas-software-showcase/blob/main/products/mern-realtime-crm-collaboration.md)** | `MERN Stack` `MongoDB` `Express` `React 19` `Node.js` `Socket.IO` | **Starting from &#36;350** | [E-Commerce &amp; POS](https://github.com/ITSAAMI/ai-saas-software-showcase/blob/main/products/mern-ecommerce-omni-pos.md) · [Real-Time CRM](https://github.com/ITSAAMI/ai-saas-software-showcase/blob/main/products/mern-realtime-crm-collaboration.md) |
-| **[MediPulse MEAN Hospital ERP](https://github.com/ITSAAMI/ai-saas-software-showcase/blob/main/products/mean-healthcare-clinic-erp.md) &amp; Hotel / School Systems** | `MEAN Stack` `Angular 18+` `Node.js` `MongoDB` / `PHP & MySQL` | **Starting from &#36;300** | [MediPulse Specs](https://github.com/ITSAAMI/ai-saas-software-showcase/blob/main/products/mean-healthcare-clinic-erp.md) · [Request Demo &rarr;](https://wa.me/923119899940?text=Assalam-o-Alaikum!%20I%20want%20details%20on%20your%20Management%20Systems.) |
-| **[CoreAxis MEAN Multi-Branch ERP](https://github.com/ITSAAMI/ai-saas-software-showcase/blob/main/products/mean-enterprise-erp-inventory.md) &amp; Custom SaaS** | `MEAN / MERN` `Angular` `React / Next.js` `Laravel 11` | **Custom Quote** | [CoreAxis ERP](https://github.com/ITSAAMI/ai-saas-software-showcase/blob/main/products/mean-enterprise-erp-inventory.md) · [Full Catalog](https://github.com/ITSAAMI/ai-saas-software-showcase) |
+| Software Product | Category & Stack | Price (USD) | Price (PKR) | Live Demo / Showcase |
+| :--- | :--- | :---: | :---: | :--- |
+| **[Syed & Sons — Clothing Shop POS, Stock Manager & Storefront](https://github.com/ITSAAMI/syed-sons-clothing-shop-software)** | `PHP 8+` `MySQL` `Bootstrap 5` `E-Commerce` `POS` | **~~&#36;350~~ &#36;300**<br>*(Special Offer)* | **~~Rs. 98,000~~ PKR 85,000**<br>*(Special Offer)* | [Unlock Live Demo &rarr;](http://syedandsons.infinityfree.me/demo.php?ref=github-profile) · [Showcase Repo](https://github.com/ITSAAMI/syed-sons-clothing-shop-software) |
+| **[TAS — Tire Arena Shop & Workshop Manager](https://github.com/ITSAAMI/tas-tire-arena-shop)** | `POS` `Inventory` `Job Cards` `Thermal Receipts` | **&#36;465** | **PKR 130,000** | [View Showcase Repo &rarr;](https://github.com/ITSAAMI/tas-tire-arena-shop) |
+| **[Tailor Management SaaS Platform](https://github.com/ITSAAMI/ai-saas-software-showcase/blob/main/products/tailor-management-saas.md)** | `PHP` `MySQL` `Measurements` `Orders & Billing` | **&#36;430** | **PKR 120,000** | [Product Specs](https://github.com/ITSAAMI/ai-saas-software-showcase/blob/main/products/tailor-management-saas.md) · [Inquire on WhatsApp &rarr;](https://wa.me/923119899940?text=Assalam-o-Alaikum!%20I%20want%20details%20for%20the%20Tailor%20Management%20SaaS.) |
+| **[OmniCart MERN](https://github.com/ITSAAMI/ai-saas-software-showcase/blob/main/products/mern-ecommerce-omni-pos.md) &amp; [NexaFlow MERN CRM](https://github.com/ITSAAMI/ai-saas-software-showcase/blob/main/products/mern-realtime-crm-collaboration.md)** | `MERN Stack` `MongoDB` `Express` `React 19` `Node.js` `Socket.IO` | **From &#36;350** | **From PKR 98,000** | [E-Commerce &amp; POS](https://github.com/ITSAAMI/ai-saas-software-showcase/blob/main/products/mern-ecommerce-omni-pos.md) · [Real-Time CRM](https://github.com/ITSAAMI/ai-saas-software-showcase/blob/main/products/mern-realtime-crm-collaboration.md) |
+| **[MediPulse MEAN Hospital ERP](https://github.com/ITSAAMI/ai-saas-software-showcase/blob/main/products/mean-healthcare-clinic-erp.md) &amp; Hotel / School Systems** | `MEAN Stack` `Angular 18+` `Node.js` `MongoDB` / `PHP & MySQL` | **From &#36;300** | **From PKR 85,000** | [MediPulse Specs](https://github.com/ITSAAMI/ai-saas-software-showcase/blob/main/products/mean-healthcare-clinic-erp.md) · [Request Demo &rarr;](https://wa.me/923119899940?text=Assalam-o-Alaikum!%20I%20want%20details%20on%20your%20Management%20Systems.) |
+| **[CoreAxis MEAN Multi-Branch ERP](https://github.com/ITSAAMI/ai-saas-software-showcase/blob/main/products/mean-enterprise-erp-inventory.md) &amp; Custom SaaS** | `MEAN / MERN` `Angular` `React / Next.js` `Laravel 11` | **From &#36;650+** | **From PKR 180,000+** | [CoreAxis ERP](https://github.com/ITSAAMI/ai-saas-software-showcase/blob/main/products/mean-enterprise-erp-inventory.md) · [Full Catalog](https://github.com/ITSAAMI/ai-saas-software-showcase) |
 
-> **Flagship Deal:** Get the complete **Syed & Sons Clothing Shop POS & Online Storefront** (**Standard &#36;350**) for just **&#36;300** (*Best Software in &#36;300 for All*) — including 256-product catalog architecture, multi-angle bridal galleries, real-time stock & profit analytics, security hardening, and English/Urdu Business Guide PDFs. [Register your details to unlock the live demo &rarr;](http://syedandsons.infinityfree.me/demo.php?ref=github-profile)
+> **Flagship Deal:** Get the complete **Syed & Sons Clothing Shop POS & Online Storefront** (**Standard &#36;350 / PKR 98,000**) for just **&#36;300 / PKR 85,000** (*Best Software in &#36;300 / Rs. 85,000 for All*) — including 256-product catalog architecture, multi-angle bridal galleries, real-time stock & profit analytics, security hardening, and English/Urdu Business Guide PDFs. [Register your details to unlock the live demo &rarr;](http://syedandsons.infinityfree.me/demo.php?ref=github-profile)
 
 ---
 
@@ -162,11 +170,23 @@ As a **Machine Learning student and practicing System Designer**, I am actively 
 
 ---
 
-## Collaboration, Research &amp; Software Inquiries
+## Collaboration, Research &amp; Official Social Links (All Platforms)
 
 - **Commercial Software &amp; Custom System Design:** WhatsApp **[0311-9899940](https://wa.me/923119899940)** | [AI &amp; SaaS Product Showcase](https://github.com/ITSAAMI/ai-saas-software-showcase) | [Live Demo Portal](http://syedandsons.infinityfree.me/demo.php?ref=github-profile)
 - **Academic &amp; ML Research Collaboration:** Open to joint research in applied ML, software security, and computer vision targeting **Elsevier, IEEE Transactions, Springer Nature, Wiley, and Emerald** venues.
-- **Website:** [syedamir.com](https://syedamir.com/) &middot; **LinkedIn:** [linkedin.com/in/itsaami](https://linkedin.com/in/itsaami) &middot; **Instagram:** [@syed__aami](https://instagram.com/syed__aami)
+
+| Platform | Handle / Address | Direct URL |
+| :--- | :--- | :--- |
+| **Portfolio Website** | `syedamir.com` | [https://syedamir.com/](https://syedamir.com/) |
+| **WhatsApp (Sales &amp; Support)** | `+92 311-9899940` | [https://wa.me/923119899940](https://wa.me/923119899940) |
+| **Email** | `itsaami42@gmail.com` | [mailto:itsaami42@gmail.com](mailto:itsaami42@gmail.com) |
+| **LinkedIn** | `in/itsaami` | [https://linkedin.com/in/itsaami](https://linkedin.com/in/itsaami) |
+| **Kaggle (ML &amp; Data Science)** | `itsaami` | [https://www.kaggle.com/itsaami](https://www.kaggle.com/itsaami) |
+| **GitHub** | `@ITSAAMI` | [https://github.com/ITSAAMI](https://github.com/ITSAAMI) |
+| **YouTube** | `@itsaami` | [https://www.youtube.com/@itsaami](https://www.youtube.com/@itsaami) |
+| **Facebook** | `itsaami` | [https://facebook.com/itsaami](https://facebook.com/itsaami) |
+| **Instagram** | `@syed__aami` | [https://instagram.com/syed__aami](https://instagram.com/syed__aami) |
+| **X (Twitter)** | `@its_aami` | [https://x.com/its_aami](https://x.com/its_aami) |
 
 <div align="center">
   <br>
